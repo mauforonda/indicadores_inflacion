@@ -10245,7 +10245,7 @@ fecha,departamento,producto,id_producto,precio,unidad,cantidad
 2026-11-26,La Paz,arroz de primera,1,15.8,kilo(s),1.0
 2026-11-27,La Paz,arroz de primera,1,15.8,kilo(s),1.0
 2026-11-28,La Paz,arroz de primera,1,15.8,kilo(s),1.0
-2026-12-01,La Paz,arroz de primera,1,7.0,kilo(s),1.0
+2026-12-01,La Paz,arroz de primera,1,15.8,kilo(s),1.0
 2026-12-03,La Paz,arroz de primera,1,15.8,kilo(s),1.0
 2026-12-04,La Paz,arroz de primera,1,15.43,kilo(s),1.0
 2024-07-29,La Paz,azucar granulada,12,7.72,kilo(s),1.0
@@ -20317,7 +20317,7 @@ fecha,departamento,producto,id_producto,precio,unidad,cantidad
 2026-11-21,Santa Cruz,azucar granulada,12,7.5,kilo(s),1.0
 2026-11-24,Santa Cruz,azucar granulada,12,7.17,kilo(s),1.0
 2026-11-26,Santa Cruz,azucar granulada,12,7.33,kilo(s),1.0
-2026-11-28,Santa Cruz,azucar granulada,12,16.9,kilo(s),1.0
+2026-11-28,Santa Cruz,azucar granulada,12,7.67,kilo(s),1.0
 2026-12-01,Santa Cruz,azucar granulada,12,7.5,kilo(s),1.0
 2025-06-17,Santa Cruz,café instantaneo nescafé (tradición tapa café),20,103.75,gramo(s),200.0
 2025-06-20,Santa Cruz,café instantaneo nescafé (tradición tapa café),20,100.0,gramo(s),200.0
